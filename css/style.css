@@ -1,0 +1,744 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#EEF5FF;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+}
+
+.container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.card{
+
+    width:380px;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.card h1{
+
+    color:#2563EB;
+
+    text-align:center;
+
+    font-size:30px;
+
+}
+
+.card h2{
+
+    text-align:center;
+
+    margin-top:5px;
+
+    color:#555;
+
+    font-size:18px;
+
+}
+
+.subjudul{
+
+    text-align:center;
+
+    margin:25px 0;
+
+    color:#777;
+
+}
+
+label{
+
+    display:block;
+
+    margin-top:15px;
+
+    font-weight:500;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:13px;
+
+    margin-top:8px;
+
+    border-radius:10px;
+
+    border:1px solid #ccc;
+
+    font-size:15px;
+
+}
+
+input:focus{
+
+    outline:none;
+
+    border:1px solid #2563EB;
+
+}
+
+button{
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:14px;
+
+    background:#2563EB;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-2px);
+
+}
+
+.versi{
+
+    margin-top:20px;
+
+    text-align:center;
+
+    color:#888;
+
+    font-size:13px;
+
+}
+
+.dashboard-card{
+
+width:420px;
+
+background:white;
+
+padding:35px;
+
+border-radius:20px;
+
+box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.dashboard-card h1{
+
+text-align:center;
+
+color:#2563EB;
+
+margin-bottom:10px;
+
+}
+
+.dashboard-card h2{
+
+text-align:center;
+
+margin-bottom:30px;
+
+color:#555;
+
+}
+
+.info{
+
+background:#EEF5FF;
+
+padding:15px;
+
+border-radius:10px;
+
+margin-bottom:25px;
+
+}
+
+.info p{
+
+margin:8px 0;
+
+}
+
+select{
+
+width:100%;
+
+padding:13px;
+
+margin-top:10px;
+
+margin-bottom:25px;
+
+font-size:16px;
+
+border-radius:10px;
+
+border:1px solid #ccc;
+
+}
+
+.secondary{
+
+background:#10B981;
+
+margin-top:15px;
+
+}
+
+.secondary:hover{
+
+background:#059669;
+
+}
+
+.danger{
+
+background:#EF4444;
+
+margin-top:15px;
+
+}
+
+.danger:hover{
+
+background:#DC2626;
+
+}
+
+.absensi-card{
+
+width:450px;
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.absensi-card h1{
+
+text-align:center;
+
+color:#2563EB;
+
+margin-bottom:10px;
+
+}
+
+.absensi-card input{
+
+margin-bottom:20px;
+
+}
+
+#daftarSiswa{
+
+max-height:350px;
+
+overflow-y:auto;
+
+margin-bottom:20px;
+
+}
+
+.siswa{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:12px;
+
+border-bottom:1px solid #eee;
+
+}
+
+.siswa:hover{
+
+background:#F8FAFC;
+
+}
+
+.statistik{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-bottom:20px;
+
+font-weight:600;
+
+}
+
+.ringkasan{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-bottom:20px;
+
+gap:10px;
+
+}
+
+.box{
+
+flex:1;
+
+background:#EEF5FF;
+
+padding:15px;
+
+border-radius:12px;
+
+text-align:center;
+
+}
+
+.box h3{
+
+font-size:15px;
+
+color:#555;
+
+margin-bottom:8px;
+
+}
+
+.box p{
+
+font-size:24px;
+
+font-weight:bold;
+
+color:#2563EB;
+
+}
+
+.progress{
+
+width:100%;
+
+height:15px;
+
+background:#ddd;
+
+border-radius:20px;
+
+overflow:hidden;
+
+margin-bottom:10px;
+
+}
+
+#progressBar{
+
+width:0%;
+
+height:100%;
+
+background:#22C55E;
+
+transition:.4s;
+
+}
+
+#persentase{
+
+text-align:center;
+
+font-weight:600;
+
+margin-bottom:20px;
+
+}
+
+.siswa{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+padding:12px;
+
+margin-bottom:10px;
+
+background:#F8FAFC;
+
+border-radius:12px;
+
+transition:.3s;
+
+}
+
+.siswa:hover{
+
+transform:scale(1.02);
+
+box-shadow:0 5px 12px rgba(0,0,0,.1);
+
+}
+
+.infoSiswa{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+}
+
+.avatar{
+
+width:45px;
+
+height:45px;
+
+border-radius:50%;
+
+background:#2563EB;
+
+color:white;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-weight:bold;
+
+font-size:18px;
+
+}
+
+.status{
+
+font-size:13px;
+
+padding:5px 10px;
+
+border-radius:20px;
+
+font-weight:600;
+
+}
+
+.hadir{
+
+background:#DCFCE7;
+
+color:#15803D;
+
+}
+
+.tidak{
+
+background:#FEE2E2;
+
+color:#B91C1C;
+
+}
+
+/* ========================= */
+/* HALAMAN RIWAYAT */
+/* ========================= */
+
+.riwayat-card{
+
+width:650px;
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.riwayat-card h1{
+
+text-align:center;
+
+color:#2563EB;
+
+margin-bottom:10px;
+
+}
+
+.riwayat-card .subjudul{
+
+text-align:center;
+
+margin-bottom:25px;
+
+color:#777;
+
+}
+
+#daftarRiwayat{
+
+margin-top:25px;
+
+max-height:450px;
+
+overflow-y:auto;
+
+}
+
+.itemRiwayat{
+
+background:#F8FAFC;
+
+border-radius:15px;
+
+padding:18px;
+
+margin-bottom:18px;
+
+box-shadow:0 3px 8px rgba(0,0,0,.08);
+
+}
+
+.itemRiwayat h3{
+
+color:#2563EB;
+
+margin-bottom:10px;
+
+}
+
+.itemRiwayat p{
+
+margin:6px 0;
+
+}
+
+.itemRiwayat button{
+
+margin-top:15px;
+
+background:#EF4444;
+
+}
+
+.itemRiwayat button:hover{
+
+background:#DC2626;
+
+}
+
+@media(max-width:700px){
+
+.riwayat-card{
+
+width:95%;
+
+}
+
+}
+
+.danger{
+
+background:#EF4444;
+
+margin-top:10px;
+
+}
+
+.danger:hover{
+
+background:#DC2626;
+
+}
+
+.pilihanStatus{
+
+display:flex;
+
+gap:10px;
+
+align-items:center;
+
+}
+
+.pilihanStatus label{
+
+font-size:13px;
+
+cursor:pointer;
+
+font-weight:600;
+
+}
+
+.pilihanStatus input{
+
+margin-right:4px;
+
+}
+
+.izin{
+
+background:#FEF3C7;
+
+color:#B45309;
+
+}
+
+.sakit{
+
+background:#DBEAFE;
+
+color:#1D4ED8;
+
+}
+
+.alfa{
+
+background:#FECACA;
+
+color:#B91C1C;
+
+}
+
+.status{
+
+padding:4px 10px;
+
+border-radius:20px;
+
+font-size:13px;
+
+font-weight:bold;
+
+}
+
+.hadir{
+
+background:#DCFCE7;
+
+color:#15803D;
+
+}
+
+.izin{
+
+background:#FEF3C7;
+
+color:#B45309;
+
+}
+
+.sakit{
+
+background:#DBEAFE;
+
+color:#2563EB;
+
+}
+
+.alfa{
+
+background:#FEE2E2;
+
+color:#DC2626;
+
+}
+
+.tabelDetail{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:20px;
+
+}
+
+.tabelDetail th{
+
+background:#2563eb;
+
+color:white;
+
+padding:12px;
+
+}
+
+.tabelDetail td{
+
+padding:10px;
+
+border-bottom:1px solid #ddd;
+
+text-align:center;
+
+}
+
+.tabelDetail tr:hover{
+
+background:#f8fafc;
+
+}

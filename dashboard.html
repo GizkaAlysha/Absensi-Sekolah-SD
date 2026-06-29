@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="dashboard-card">
+
+<h1>Dashboard</h1>
+
+<h2 id="guru"></h2>
+
+<div class="info">
+
+<p>
+
+Hari :
+
+<span id="hari"></span>
+
+</p>
+
+<p>
+
+Tanggal :
+
+<span id="tanggal"></span>
+
+</p>
+
+</div>
+
+<label>
+
+Pilih Kelas
+
+</label>
+
+<select id="kelas">
+
+<option>Kelas 1</option>
+
+<option>Kelas 2</option>
+
+<option>Kelas 3</option>
+
+<option>Kelas 4</option>
+
+<option>Kelas 5</option>
+
+<option>Kelas 6</option>
+
+</select>
+
+<button
+onclick="mulaiAbsensi()">
+
+Mulai Absensi
+
+</button>
+
+<button
+class="secondary"
+onclick="riwayat()">
+
+Riwayat
+
+</button>
+
+<button
+class="danger"
+onclick="resetData()">
+
+Reset Data
+
+</button>
+
+</div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

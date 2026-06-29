@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Riwayat Absensi</title>
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="riwayat-card">
+
+            <h1>Riwayat Absensi</h1>
+
+            <p class="subjudul">
+
+                Semua data absensi yang telah disimpan
+
+            </p>
+
+            <input
+                type="text"
+                id="cariRiwayat"
+                placeholder="Cari kelas atau tanggal..."
+                onkeyup="cariRiwayat()">
+
+            <div id="daftarRiwayat">
+
+            </div>
+
+            <button
+                onclick="exportCSV()">
+
+                Export CSV
+
+            </button>
+
+            <button
+                class="secondary"
+                onclick="kembali()">
+
+                Kembali
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="js/riwayat.js"></script>
+
+</body>
+
+</html>
